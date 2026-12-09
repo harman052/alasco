@@ -1,3 +1,5 @@
+> ⚠️ Archived project. No longer maintained.
+
 ## Steps to run
 
 In the project directory, run:
